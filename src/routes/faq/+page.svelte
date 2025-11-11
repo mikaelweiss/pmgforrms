@@ -117,7 +117,7 @@
 				We're here to help! Reach out to our support team for personalized assistance.
 			</p>
 			<div class="flex flex-col sm:flex-row gap-4 justify-center">
-				<a href="https://apps.apple.com/us/app/strive-planner/id6472100413" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+				<a href="https://apps.apple.com/app/apple-store/id6472100413?pt=127673313&ct=pmgforrms&mt=8" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
 					Download the App
 				</a>
 				<a href="/about" class="border-2 border-blue-600 text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors">

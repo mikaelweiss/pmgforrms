@@ -59,7 +59,7 @@
 
 				<div class="space-y-4">
 					<a
-						href="https://apps.apple.com/us/app/strive-planner/id6472100413"
+						href="https://apps.apple.com/app/apple-store/id6472100413?pt=127673313&ct=pmgforrms&mt=8"
 						class="bg-black text-white px-8 py-4 rounded-lg flex items-center justify-center space-x-3 hover:bg-gray-800 transition-colors"
 					>
 						<svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
@@ -270,7 +270,7 @@
 				Download now and begin your journey of intentional living
 			</p>
 			<a
-				href="https://apps.apple.com/us/app/strive-planner/id6472100413"
+				href="https://apps.apple.com/app/apple-store/id6472100413?pt=127673313&ct=pmgforrms&mt=8"
 				class="bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors inline-block"
 			>
 				Download Strive Planner

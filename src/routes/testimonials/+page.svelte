@@ -109,7 +109,7 @@
 			We'd love to hear how Strive Planner has helped you live more intentionally.
 		</p>
 		<div class="flex flex-col sm:flex-row gap-4 justify-center">
-			<a href="https://apps.apple.com/us/app/strive-planner/id6472100413" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+			<a href="https://apps.apple.com/app/apple-store/id6472100413?pt=127673313&ct=pmgforrms&mt=8" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
 				Download the App
 			</a>
 		</div>
