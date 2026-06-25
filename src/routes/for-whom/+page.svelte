@@ -13,14 +13,16 @@
 </svelte:head>
 
 <section class="bg-stone-50 py-24 sm:py-32">
-	<div class="mx-auto max-w-7xl px-6 lg:px-8">
-		<p class="text-base/7 font-medium text-amber-700 sm:text-sm/6">For whom</p>
-		<h1 class="mt-2 max-w-[18ch] text-5xl font-semibold tracking-tight text-stone-900 text-balance">
-			Who is Strive Planner perfect for?
+	<div class="mx-auto max-w-7xl px-6 text-center lg:px-8">
+		<h1
+			class="mx-auto max-w-[18ch] text-4xl font-semibold tracking-tight text-stone-900 text-balance md:text-5xl"
+		>
+			Who is Strive Planner<br />
+			<span class="text-amber-700">Perfect For?</span>
 		</h1>
-		<p class="mt-6 max-w-[60ch] text-lg/8 text-stone-600 text-pretty sm:text-base/7">
+		<p class="mx-auto mt-6 max-w-[60ch] text-lg/8 text-stone-600 text-pretty">
 			Designed for anyone who wants to live intentionally and align their daily actions with their
-			values and goals.
+			values and goals
 		</p>
 	</div>
 </section>
@@ -29,8 +31,8 @@
 	<div class="mx-auto max-w-7xl px-6 lg:px-8">
 		<div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
 			<div class="rounded-2xl bg-stone-50 p-8 ring-1 ring-stone-950/5">
-				<div class="flex size-12 items-center justify-center rounded-xl bg-amber-100">
-					<svg class="size-6 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+				<div class="flex size-16 items-center justify-center rounded-full bg-amber-100">
+					<svg class="size-8 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
 						><path
 							stroke-linecap="round"
 							stroke-linejoin="round"
@@ -39,53 +41,53 @@
 						/></svg
 					>
 				</div>
-				<h2 class="mt-6 text-2xl font-semibold tracking-tight text-stone-900 text-balance">
+				<h2 class="mt-6 text-2xl font-semibold tracking-tight text-stone-900">
 					Returned Missionaries
 				</h2>
-				<p class="mt-4 text-base/7 text-stone-600 text-pretty sm:text-sm/6">
+				<p class="mt-4 text-base/7 text-stone-600 text-pretty">
 					You've experienced the power of structured, purposeful planning during your mission. Now
 					bring that same intentionality to your post-mission life.
 				</p>
-				<h3 class="mt-6 text-sm font-semibold text-stone-900">Perfect for you if:</h3>
+				<h3 class="mt-6 text-lg font-semibold text-stone-900">Perfect for you if:</h3>
 				<ul role="list" class="mt-3 flex flex-col gap-2">
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You miss the structure and purpose of mission planning
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You want to maintain spiritual and personal growth
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You're transitioning to school, work, or family life
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You value goal setting and daily accountability
 					</li>
 				</ul>
-				<div class="mt-6 rounded-xl bg-amber-50 p-4">
+				<div class="mt-6 rounded-xl bg-amber-100 p-4">
 					<p class="text-sm/6 text-amber-900">
 						<strong class="font-semibold">Did you know?</strong> Over 60,000 missionaries return home
 						each year and seek ways to maintain the purpose and structure they experienced on their missions.
@@ -94,8 +96,8 @@
 			</div>
 
 			<div class="rounded-2xl bg-stone-50 p-8 ring-1 ring-stone-950/5">
-				<div class="flex size-12 items-center justify-center rounded-xl bg-amber-100">
-					<svg class="size-6 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+				<div class="flex size-16 items-center justify-center rounded-full bg-amber-100">
+					<svg class="size-8 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
 						><path
 							stroke-linecap="round"
 							stroke-linejoin="round"
@@ -104,53 +106,53 @@
 						/></svg
 					>
 				</div>
-				<h2 class="mt-6 text-2xl font-semibold tracking-tight text-stone-900 text-balance">
+				<h2 class="mt-6 text-2xl font-semibold tracking-tight text-stone-900">
 					Young Professionals
 				</h2>
-				<p class="mt-4 text-base/7 text-stone-600 text-pretty sm:text-sm/6">
+				<p class="mt-4 text-base/7 text-stone-600 text-pretty">
 					Balance career growth with personal values and avoid burnout by aligning your daily work
 					with your broader life purpose.
 				</p>
-				<h3 class="mt-6 text-sm font-semibold text-stone-900">Perfect for you if:</h3>
+				<h3 class="mt-6 text-lg font-semibold text-stone-900">Perfect for you if:</h3>
 				<ul role="list" class="mt-3 flex flex-col gap-2">
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You want to advance your career without sacrificing values
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You struggle with work-life balance and boundaries
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You seek meaning beyond professional achievement
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You want to develop leadership and personal skills
 					</li>
 				</ul>
-				<div class="mt-6 rounded-xl bg-amber-50 p-4">
+				<div class="mt-6 rounded-xl bg-amber-100 p-4">
 					<p class="text-sm/6 text-amber-900">
 						<strong class="font-semibold">Work smarter:</strong> Integrate your professional goals with
 						personal values to create sustainable success and fulfillment.
@@ -159,8 +161,8 @@
 			</div>
 
 			<div class="rounded-2xl bg-stone-50 p-8 ring-1 ring-stone-950/5">
-				<div class="flex size-12 items-center justify-center rounded-xl bg-amber-100">
-					<svg class="size-6 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+				<div class="flex size-16 items-center justify-center rounded-full bg-amber-100">
+					<svg class="size-8 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
 						><path
 							stroke-linecap="round"
 							stroke-linejoin="round"
@@ -169,53 +171,51 @@
 						/></svg
 					>
 				</div>
-				<h2 class="mt-6 text-2xl font-semibold tracking-tight text-stone-900 text-balance">
-					Families
-				</h2>
-				<p class="mt-4 text-base/7 text-stone-600 text-pretty sm:text-sm/6">
+				<h2 class="mt-6 text-2xl font-semibold tracking-tight text-stone-900">Families</h2>
+				<p class="mt-4 text-base/7 text-stone-600 text-pretty">
 					Strengthen family bonds through shared goal setting, coordinated schedules, and
 					intentional family time together.
 				</p>
-				<h3 class="mt-6 text-sm font-semibold text-stone-900">Perfect for you if:</h3>
+				<h3 class="mt-6 text-lg font-semibold text-stone-900">Perfect for you if:</h3>
 				<ul role="list" class="mt-3 flex flex-col gap-2">
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You want to coordinate family schedules and activities
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You seek to create shared family goals and values
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You want to balance individual and family needs
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You value quality time and relationship building
 					</li>
 				</ul>
-				<div class="mt-6 rounded-xl bg-amber-50 p-4">
+				<div class="mt-6 rounded-xl bg-amber-100 p-4">
 					<p class="text-sm/6 text-amber-900">
 						<strong class="font-semibold">Family unity:</strong> Create shared purpose and strengthen
 						relationships through coordinated planning and mutual support.
@@ -224,8 +224,8 @@
 			</div>
 
 			<div class="rounded-2xl bg-stone-50 p-8 ring-1 ring-stone-950/5">
-				<div class="flex size-12 items-center justify-center rounded-xl bg-amber-100">
-					<svg class="size-6 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+				<div class="flex size-16 items-center justify-center rounded-full bg-amber-100">
+					<svg class="size-8 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
 						><path
 							stroke-linecap="round"
 							stroke-linejoin="round"
@@ -234,53 +234,53 @@
 						/></svg
 					>
 				</div>
-				<h2 class="mt-6 text-2xl font-semibold tracking-tight text-stone-900 text-balance">
+				<h2 class="mt-6 text-2xl font-semibold tracking-tight text-stone-900">
 					Personal Development Enthusiasts
 				</h2>
-				<p class="mt-4 text-base/7 text-stone-600 text-pretty sm:text-sm/6">
+				<p class="mt-4 text-base/7 text-stone-600 text-pretty">
 					If you're passionate about self-improvement, habit formation, and living your best life,
 					Strive Planner provides the structure you need.
 				</p>
-				<h3 class="mt-6 text-sm font-semibold text-stone-900">Perfect for you if:</h3>
+				<h3 class="mt-6 text-lg font-semibold text-stone-900">Perfect for you if:</h3>
 				<ul role="list" class="mt-3 flex flex-col gap-2">
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You love setting and achieving personal goals
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You read self-help and personal development books
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You want to build better habits and routines
 					</li>
-					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
-						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+					<li class="flex items-start gap-2 text-base/7 text-stone-600">
+						<svg class="mt-1.5 size-4 shrink-0 fill-amber-600" viewBox="0 0 20 20"
 							><path
 								fill-rule="evenodd"
-								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
 								clip-rule="evenodd"
 							/></svg
 						>You seek accountability and progress tracking
 					</li>
 				</ul>
-				<div class="mt-6 rounded-xl bg-amber-50 p-4">
+				<div class="mt-6 rounded-xl bg-amber-100 p-4">
 					<p class="text-sm/6 text-amber-900">
 						<strong class="font-semibold">Growth mindset:</strong> Transform your aspirations into achievements
 						through consistent, intentional daily actions.
@@ -293,22 +293,20 @@
 
 <section class="bg-stone-50 py-24 sm:py-32">
 	<div class="mx-auto max-w-7xl px-6 lg:px-8">
-		<div>
-			<h2 class="max-w-[24ch] text-4xl font-semibold tracking-tight text-stone-900 text-balance">
-				Common values across all users
+		<div class="mx-auto max-w-2xl text-center">
+			<h2 class="text-3xl font-semibold tracking-tight text-stone-900 text-balance">
+				Common Values Across All Users
 			</h2>
-			<p class="mt-4 max-w-[60ch] text-lg/8 text-stone-600 text-pretty sm:text-base/7">
+			<p class="mx-auto mt-4 text-lg/8 text-stone-600 text-pretty">
 				Regardless of your background, you'll find Strive Planner valuable if you share these core
-				values.
+				values
 			</p>
 		</div>
 
 		<div class="mt-16 grid grid-cols-1 gap-10 md:grid-cols-3">
-			<div>
-				<div
-					class="flex size-12 items-center justify-center rounded-xl bg-white ring-1 ring-stone-950/5"
-				>
-					<svg class="size-6 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+			<div class="text-center">
+				<div class="mx-auto flex size-20 items-center justify-center rounded-full bg-amber-100">
+					<svg class="size-10 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
 						><path
 							stroke-linecap="round"
 							stroke-linejoin="round"
@@ -317,17 +315,15 @@
 						/></svg
 					>
 				</div>
-				<h3 class="mt-6 text-lg font-semibold text-stone-900 sm:text-base">Intentionality</h3>
-				<p class="mt-2 text-base/7 text-stone-600 text-pretty sm:text-sm/6">
+				<h3 class="mt-4 text-xl font-semibold text-stone-900">Intentionality</h3>
+				<p class="mt-2 text-base/7 text-stone-600 text-pretty">
 					You believe in living with purpose rather than drifting through life. Every action should
 					align with your values and goals.
 				</p>
 			</div>
-			<div>
-				<div
-					class="flex size-12 items-center justify-center rounded-xl bg-white ring-1 ring-stone-950/5"
-				>
-					<svg class="size-6 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+			<div class="text-center">
+				<div class="mx-auto flex size-20 items-center justify-center rounded-full bg-amber-100">
+					<svg class="size-10 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
 						><path
 							stroke-linecap="round"
 							stroke-linejoin="round"
@@ -336,17 +332,15 @@
 						/></svg
 					>
 				</div>
-				<h3 class="mt-6 text-lg font-semibold text-stone-900 sm:text-base">Growth</h3>
-				<p class="mt-2 text-base/7 text-stone-600 text-pretty sm:text-sm/6">
+				<h3 class="mt-4 text-xl font-semibold text-stone-900">Growth</h3>
+				<p class="mt-2 text-base/7 text-stone-600 text-pretty">
 					You're committed to continuous improvement and believe that small, consistent actions lead
 					to significant personal growth.
 				</p>
 			</div>
-			<div>
-				<div
-					class="flex size-12 items-center justify-center rounded-xl bg-white ring-1 ring-stone-950/5"
-				>
-					<svg class="size-6 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+			<div class="text-center">
+				<div class="mx-auto flex size-20 items-center justify-center rounded-full bg-amber-100">
+					<svg class="size-10 text-amber-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"
 						><path
 							stroke-linecap="round"
 							stroke-linejoin="round"
@@ -355,9 +349,9 @@
 						/></svg
 					>
 				</div>
-				<h3 class="mt-6 text-lg font-semibold text-stone-900 sm:text-base">Balance</h3>
-				<p class="mt-2 text-base/7 text-stone-600 text-pretty sm:text-sm/6">
-					You seek harmony between different areas of life — work, family, personal growth, and
+				<h3 class="mt-4 text-xl font-semibold text-stone-900">Balance</h3>
+				<p class="mt-2 text-base/7 text-stone-600 text-pretty">
+					You seek harmony between different areas of life - work, family, personal growth, and
 					spiritual well-being.
 				</p>
 			</div>
@@ -367,16 +361,16 @@
 
 <section class="bg-stone-900 py-24 sm:py-32">
 	<div class="mx-auto max-w-7xl px-6 text-center lg:px-8">
-		<h2 class="mx-auto max-w-[24ch] text-4xl font-semibold tracking-tight text-white text-balance">
-			Find your people. Live your purpose.
+		<h2 class="text-3xl font-semibold tracking-tight text-white text-balance">
+			Find Your People. Live Your Purpose.
 		</h2>
-		<p class="mx-auto mt-4 max-w-[48ch] text-lg/8 text-stone-300 text-pretty sm:text-base/7">
+		<p class="mx-auto mt-4 max-w-[60ch] text-lg/8 text-stone-300 text-pretty">
 			Join hundreds of like-minded individuals who are choosing to live intentionally.
 		</p>
 		<div class="mt-10">
 			<a
 				href="/download"
-				class="rounded-xl bg-amber-700 px-4 py-3 text-base font-medium text-white hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700 sm:text-sm"
+				class="inline-block rounded-xl bg-amber-700 px-5 py-3 text-base font-medium text-white hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700"
 				>Download Strive Planner Today</a
 			>
 		</div>

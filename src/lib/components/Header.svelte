@@ -9,26 +9,24 @@
 			<span class="text-base font-semibold text-stone-900 sm:text-sm">Strive Planner</span>
 		</a>
 
-		<div class="flex items-center gap-6 max-lg:hidden">
-			<a href="/features" class="text-sm font-normal text-stone-500 hover:text-stone-900"
+		<div class="flex items-center gap-6 max-md:hidden">
+			<a href="/" class="text-sm font-medium text-stone-900 hover:text-amber-700">Home</a>
+			<a href="/features" class="text-sm font-medium text-stone-500 hover:text-amber-700"
 				>Features</a
 			>
-			<a href="/for-whom" class="text-sm font-normal text-stone-500 hover:text-stone-900"
+			<a href="/for-whom" class="text-sm font-medium text-stone-500 hover:text-amber-700"
 				>For Whom</a
 			>
-			<a href="/about" class="text-sm font-normal text-stone-500 hover:text-stone-900">About</a>
-			<a href="/testimonials" class="text-sm font-normal text-stone-500 hover:text-stone-900"
-				>Testimonials</a
-			>
-			<a href="/faq" class="text-sm font-normal text-stone-500 hover:text-stone-900">FAQ</a>
+			<a href="/about" class="text-sm font-medium text-stone-500 hover:text-amber-700">About</a>
+			<a href="/blog" class="text-sm font-medium text-stone-500 hover:text-amber-700">Blog</a>
 		</div>
 
-		<div class="max-lg:hidden">
+		<div class="max-md:hidden">
 			<a
 				href="https://apps.apple.com/app/apple-store/id6472100413?pt=127673313&ct=pmgforrms&mt=8"
-				class="relative rounded-xl bg-amber-700 px-3 py-2 text-sm font-medium text-white hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700"
+				class="relative rounded-xl bg-amber-700 px-4 py-2 text-sm font-medium text-white hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700"
 			>
-				Download App
+				Download iOS App
 				<span
 					class="pointer-fine:hidden absolute left-1/2 top-1/2 size-[max(100%,3rem)] -translate-1/2"
 					aria-hidden="true"
@@ -38,7 +36,7 @@
 
 		<button
 			type="button"
-			class="relative lg:hidden"
+			class="relative md:hidden"
 			aria-label="Open menu"
 			onclick={() => (mobileMenuOpen = !mobileMenuOpen)}
 		>
@@ -57,40 +55,40 @@
 	</nav>
 
 	{#if mobileMenuOpen}
-		<div class="lg:hidden">
+		<div class="md:hidden">
 			<div class="border-t border-stone-950/5 px-6 py-4">
 				<div class="flex flex-col gap-4">
 					<a
+						href="/"
+						class="text-base font-medium text-stone-900 hover:text-amber-700"
+						onclick={() => (mobileMenuOpen = false)}>Home</a
+					>
+					<a
 						href="/features"
-						class="text-base font-normal text-stone-600 hover:text-stone-900"
+						class="text-base font-medium text-stone-600 hover:text-amber-700"
 						onclick={() => (mobileMenuOpen = false)}>Features</a
 					>
 					<a
 						href="/for-whom"
-						class="text-base font-normal text-stone-600 hover:text-stone-900"
+						class="text-base font-medium text-stone-600 hover:text-amber-700"
 						onclick={() => (mobileMenuOpen = false)}>For Whom</a
 					>
 					<a
 						href="/about"
-						class="text-base font-normal text-stone-600 hover:text-stone-900"
+						class="text-base font-medium text-stone-600 hover:text-amber-700"
 						onclick={() => (mobileMenuOpen = false)}>About</a
 					>
 					<a
-						href="/testimonials"
-						class="text-base font-normal text-stone-600 hover:text-stone-900"
-						onclick={() => (mobileMenuOpen = false)}>Testimonials</a
-					>
-					<a
-						href="/faq"
-						class="text-base font-normal text-stone-600 hover:text-stone-900"
-						onclick={() => (mobileMenuOpen = false)}>FAQ</a
+						href="/blog"
+						class="text-base font-medium text-stone-600 hover:text-amber-700"
+						onclick={() => (mobileMenuOpen = false)}>Blog</a
 					>
 					<a
 						href="https://apps.apple.com/app/apple-store/id6472100413?pt=127673313&ct=pmgforrms&mt=8"
-						class="mt-2 rounded-xl bg-amber-700 px-3 py-2.5 text-center text-base font-medium text-white hover:bg-amber-800"
+						class="mt-2 rounded-xl bg-amber-700 px-4 py-2.5 text-center text-base font-medium text-white hover:bg-amber-800"
 						onclick={() => (mobileMenuOpen = false)}
 					>
-						Download App
+						Download iOS App
 					</a>
 				</div>
 			</div>
