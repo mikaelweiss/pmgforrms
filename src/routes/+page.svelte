@@ -1,172 +1,205 @@
 <svelte:head>
 	<title>Strive Planner - Intentional Living App for iOS</title>
-	<meta name="description" content="Shape your life, one day at a time. The planning app for returned missionaries and anyone seeking intentional living through daily goals and reflections." />
+	<meta
+		name="description"
+		content="Shape your life, one day at a time. The planning app for returned missionaries and anyone seeking intentional living through daily goals and reflections."
+	/>
 	<meta property="og:title" content="Strive Planner - Intentional Living App" />
-	<meta property="og:description" content="Shape your life, one day at a time. The planning app for people who want to live on purpose, not just be productive." />
+	<meta
+		property="og:description"
+		content="Shape your life, one day at a time. The planning app for people who want to live on purpose, not just be productive."
+	/>
 	<link rel="canonical" href="https://pmgforrms.org" />
 </svelte:head>
 
-<section class="relative bg-gradient-to-br from-blue-50 to-indigo-100">
-	<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
-		<div class="text-center">
-			<h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
-				Shape Your Life,<br />
-				<span class="text-blue-600">One Day at a Time</span>
-			</h1>
-			<p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-				The intentional living app for returned missionaries and anyone seeking to align daily actions with life goals. 
-				The app that finally brings the structure and intentionality you loved on your mission.
-			</p>
-			<div class="flex flex-col sm:flex-row gap-4 justify-center">
-				<a href="/download" class="bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors">
-					Download on App Store
-				</a>
-				<a href="/features" class="bg-white text-blue-600 px-8 py-4 rounded-lg text-lg font-semibold border-2 border-blue-600 hover:bg-blue-50 transition-colors">
-					Learn More
-				</a>
+<section class="overflow-hidden bg-stone-50 py-24 sm:py-32">
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<div class="grid grid-cols-1 items-center gap-16 lg:grid-cols-2">
+			<div>
+				<p class="text-base/7 font-medium text-amber-700 sm:text-sm/6">
+					Intentional living for everyone
+				</p>
+				<h1 class="mt-2 text-5xl font-semibold tracking-tight text-stone-900 text-balance">
+					Shape your life, one day at a time
+				</h1>
+				<p class="mt-6 max-w-[48ch] text-lg/8 text-stone-600 text-pretty sm:text-base/7">
+					The planning app for returned missionaries and anyone seeking to align daily actions with
+					life goals. Bring the structure and intentionality you loved on your mission to every part
+					of your life.
+				</p>
+				<div class="mt-10 flex gap-4">
+					<a
+						href="https://apps.apple.com/app/apple-store/id6472100413?pt=127673313&ct=pmgforrms&mt=8"
+						class="rounded-xl bg-amber-700 px-4 py-3 text-base font-medium text-white hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700 sm:text-sm"
+						>Download on App Store</a
+					>
+					<a
+						href="/features"
+						class="rounded-xl px-4 py-3 text-base font-medium text-stone-700 hover:text-stone-900 sm:text-sm"
+						>Learn more &rarr;</a
+					>
+				</div>
+			</div>
+			<div class="flex justify-center gap-6 max-lg:hidden">
+				<img
+					src="/images/screenshots/3.png"
+					alt="Strive Planner calendar view"
+					class="w-52 rounded-3xl ring-1 ring-black/5"
+				/>
+				<img
+					src="/images/screenshots/4.png"
+					alt="Strive Planner goals view"
+					class="w-52 translate-y-8 rounded-3xl ring-1 ring-black/5"
+				/>
 			</div>
 		</div>
 	</div>
 </section>
 
-<section class="py-16 bg-white">
-	<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-		<div class="text-center mb-12">
-			<h2 class="text-3xl font-bold text-gray-900 mb-4">
-				From Mission Planning to Life Planning
+<section class="py-24 sm:py-32">
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<div>
+			<p class="text-base font-medium text-amber-700 sm:text-sm">From mission to life</p>
+			<h2
+				class="mt-2 max-w-[30ch] text-4xl font-semibold tracking-tight text-stone-900 text-balance"
+			>
+				Everything you need for intentional daily planning
 			</h2>
-			<p class="text-lg text-gray-600 max-w-2xl mx-auto">
-				Just as PMG (Preach My Gospel) helped you plan meaningful missionary work, Strive Planner helps you plan a purposeful life after your mission.
+			<p class="mt-4 max-w-[48ch] text-lg/8 text-stone-600 text-pretty sm:text-base/7">
+				Just as PMG helped you plan meaningful missionary work, Strive Planner helps you plan a
+				purposeful life after your mission.
 			</p>
 		</div>
-		
-		<div class="grid md:grid-cols-3 gap-8">
-			<div class="text-center">
-				<div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-					<svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
-					</svg>
-				</div>
-				<h3 class="text-xl font-semibold text-gray-900 mb-2">Daily Intentions</h3>
-				<p class="text-gray-600">Start each day with purpose and end with meaningful reflection</p>
+
+		<dl class="mt-16 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
+			<div>
+				<dt class="text-lg font-semibold text-stone-900 sm:text-base">Daily Intentions</dt>
+				<dd class="mt-2 text-base/7 text-stone-600 sm:text-sm/6">
+					Start each morning with clear intentions and end each day with meaningful reflection.
+					Build the habit of purposeful living.
+				</dd>
 			</div>
-			
-			<div class="text-center">
-				<div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-					<svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
-					</svg>
-				</div>
-				<h3 class="text-xl font-semibold text-gray-900 mb-2">Goal Tracking</h3>
-				<p class="text-gray-600">Set meaningful goals and track your progress visually</p>
+			<div>
+				<dt class="text-lg font-semibold text-stone-900 sm:text-base">Goal Tracking</dt>
+				<dd class="mt-2 text-base/7 text-stone-600 sm:text-sm/6">
+					Set meaningful goals aligned with your values and track your progress visually. Break down
+					big dreams into actionable steps.
+				</dd>
 			</div>
-			
-			<div class="text-center">
-				<div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-					<svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
-					</svg>
-				</div>
-				<h3 class="text-xl font-semibold text-gray-900 mb-2">Calendar Integration</h3>
-				<p class="text-gray-600">Seamless sync with your existing calendar and events</p>
+			<div>
+				<dt class="text-lg font-semibold text-stone-900 sm:text-base">Calendar Integration</dt>
+				<dd class="mt-2 text-base/7 text-stone-600 sm:text-sm/6">
+					Seamless sync with Apple Calendar brings your planning into your existing workflow. No
+					need to juggle multiple apps.
+				</dd>
+			</div>
+		</dl>
+	</div>
+</section>
+
+<section class="bg-stone-50 py-24 sm:py-32">
+	<div class="mx-auto max-w-7xl px-6 lg:px-8">
+		<div class="grid grid-cols-1 gap-10 lg:grid-cols-2">
+			<div class="rounded-2xl bg-white p-8 ring-1 ring-stone-950/5 lg:p-10">
+				<h3 class="text-lg font-semibold text-stone-900 sm:text-base">During Your Mission</h3>
+				<ul role="list" class="mt-6 flex flex-col gap-3">
+					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
+						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+							><path
+								fill-rule="evenodd"
+								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								clip-rule="evenodd"
+							/></svg
+						>Structured daily planning with PMG
+					</li>
+					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
+						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+							><path
+								fill-rule="evenodd"
+								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								clip-rule="evenodd"
+							/></svg
+						>Clear goals and objectives
+					</li>
+					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
+						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+							><path
+								fill-rule="evenodd"
+								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								clip-rule="evenodd"
+							/></svg
+						>Daily accountability and reflection
+					</li>
+					<li class="flex items-start gap-3 text-base/7 text-stone-600 sm:text-sm/6">
+						<svg class="mt-1 size-4 shrink-0 fill-amber-600" viewBox="0 0 16 16"
+							><path
+								fill-rule="evenodd"
+								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								clip-rule="evenodd"
+							/></svg
+						>Sense of purpose and direction
+					</li>
+				</ul>
+			</div>
+			<div class="rounded-2xl bg-amber-700 p-8 lg:p-10">
+				<h3 class="text-lg font-semibold text-white sm:text-base">After Your Mission</h3>
+				<ul role="list" class="mt-6 flex flex-col gap-3">
+					<li class="flex items-start gap-3 text-base/7 text-amber-100 sm:text-sm/6">
+						<svg class="mt-1 size-4 shrink-0 fill-white" viewBox="0 0 16 16"
+							><path
+								fill-rule="evenodd"
+								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								clip-rule="evenodd"
+							/></svg
+						>Strive Planner for intentional living
+					</li>
+					<li class="flex items-start gap-3 text-base/7 text-amber-100 sm:text-sm/6">
+						<svg class="mt-1 size-4 shrink-0 fill-white" viewBox="0 0 16 16"
+							><path
+								fill-rule="evenodd"
+								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								clip-rule="evenodd"
+							/></svg
+						>Personal goals and life vision
+					</li>
+					<li class="flex items-start gap-3 text-base/7 text-amber-100 sm:text-sm/6">
+						<svg class="mt-1 size-4 shrink-0 fill-white" viewBox="0 0 16 16"
+							><path
+								fill-rule="evenodd"
+								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								clip-rule="evenodd"
+							/></svg
+						>Daily intentions and reflections
+					</li>
+					<li class="flex items-start gap-3 text-base/7 text-amber-100 sm:text-sm/6">
+						<svg class="mt-1 size-4 shrink-0 fill-white" viewBox="0 0 16 16"
+							><path
+								fill-rule="evenodd"
+								d="M12.416 3.376a.75.75 0 0 1 .208 1.04l-5 7.5a.75.75 0 0 1-1.154.114l-3-3a.75.75 0 0 1 1.06-1.06l2.353 2.353 4.493-6.74a.75.75 0 0 1 1.04-.207Z"
+								clip-rule="evenodd"
+							/></svg
+						>Purpose-driven daily life
+					</li>
+				</ul>
 			</div>
 		</div>
 	</div>
 </section>
 
-<section class="py-16 bg-gray-50">
-	<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-		<div class="text-center mb-12">
-			<h2 class="text-3xl font-bold text-gray-900 mb-4">
-				Perfect for Returned Missionaries
-			</h2>
-			<p class="text-lg text-gray-600 max-w-2xl mx-auto">
-				You've experienced the power of structured, purposeful planning. Now bring that same intentionality to your post-mission life.
-			</p>
-		</div>
-		
-		<div class="bg-white rounded-lg shadow-lg p-8 max-w-4xl mx-auto">
-			<div class="grid md:grid-cols-2 gap-8">
-				<div>
-					<h3 class="text-xl font-semibold text-gray-900 mb-4">During Your Mission</h3>
-					<ul class="space-y-3 text-gray-600">
-						<li class="flex items-start">
-							<svg class="w-5 h-5 text-green-500 mt-0.5 mr-3" fill="currentColor" viewBox="0 0 20 20">
-								<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-							</svg>
-							Structured daily planning with PMG
-						</li>
-						<li class="flex items-start">
-							<svg class="w-5 h-5 text-green-500 mt-0.5 mr-3" fill="currentColor" viewBox="0 0 20 20">
-								<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-							</svg>
-							Clear goals and objectives
-						</li>
-						<li class="flex items-start">
-							<svg class="w-5 h-5 text-green-500 mt-0.5 mr-3" fill="currentColor" viewBox="0 0 20 20">
-								<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-							</svg>
-							Daily accountability and reflection
-						</li>
-						<li class="flex items-start">
-							<svg class="w-5 h-5 text-green-500 mt-0.5 mr-3" fill="currentColor" viewBox="0 0 20 20">
-								<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-							</svg>
-							Sense of purpose and direction
-						</li>
-					</ul>
-				</div>
-				
-				<div>
-					<h3 class="text-xl font-semibold text-gray-900 mb-4">After Your Mission</h3>
-					<ul class="space-y-3 text-gray-600">
-						<li class="flex items-start">
-							<svg class="w-5 h-5 text-blue-500 mt-0.5 mr-3" fill="currentColor" viewBox="0 0 20 20">
-								<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-							</svg>
-							Strive Planner for intentional living
-						</li>
-						<li class="flex items-start">
-							<svg class="w-5 h-5 text-blue-500 mt-0.5 mr-3" fill="currentColor" viewBox="0 0 20 20">
-								<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-							</svg>
-							Personal goals and life vision
-						</li>
-						<li class="flex items-start">
-							<svg class="w-5 h-5 text-blue-500 mt-0.5 mr-3" fill="currentColor" viewBox="0 0 20 20">
-								<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-							</svg>
-							Daily intentions and reflections
-						</li>
-						<li class="flex items-start">
-							<svg class="w-5 h-5 text-blue-500 mt-0.5 mr-3" fill="currentColor" viewBox="0 0 20 20">
-								<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
-							</svg>
-							Purpose-driven daily life
-						</li>
-					</ul>
-				</div>
-			</div>
-			
-			<div class="text-center mt-8">
-				<a href="/download" class="bg-blue-600 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors inline-block">
-					Continue Your Journey of Intentional Living
-				</a>
-			</div>
-		</div>
-	</div>
-</section>
-
-<section class="py-16 bg-blue-600 text-white">
-	<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-		<h2 class="text-3xl font-bold mb-4">
-			Ready to Live Intentionally?
+<section class="bg-stone-900 py-24 sm:py-32">
+	<div class="mx-auto max-w-7xl px-6 text-center lg:px-8">
+		<h2 class="mx-auto max-w-[24ch] text-4xl font-semibold tracking-tight text-white text-balance">
+			Ready to live intentionally?
 		</h2>
-		<p class="text-xl mb-8 opacity-90">
+		<p class="mx-auto mt-4 max-w-[48ch] text-lg/8 text-stone-300 text-pretty sm:text-base/7">
 			Join hundreds of others who are shaping their lives, one day at a time.
 		</p>
-		<a href="/download" class="bg-white text-blue-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors inline-block">
-			Download Strive Planner on the App Store
-		</a>
+		<div class="mt-10">
+			<a
+				href="https://apps.apple.com/app/apple-store/id6472100413?pt=127673313&ct=pmgforrms&mt=8"
+				class="rounded-xl bg-amber-700 px-4 py-3 text-base font-medium text-white hover:bg-amber-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700 sm:text-sm"
+				>Download Strive Planner</a
+			>
+		</div>
 	</div>
 </section>

@@ -9,12 +9,15 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
 </svelte:head>
 
-<div class="min-h-screen bg-white">
-	<Header />
-	<main>
-		{@render children?.()}
-	</main>
-	<Footer />
+<div class="min-h-dvh bg-white antialiased">
+	<div class="isolate">
+		<Header />
+		<main>
+			{@render children?.()}
+		</main>
+		<Footer />
+	</div>
 </div>
