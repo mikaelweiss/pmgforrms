@@ -26,3 +26,4 @@ vite.config.ts.timestamp-*
 .direnv
 result
 
+.claude/settings.local.json

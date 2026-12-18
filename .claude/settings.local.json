@@ -1,7 +1,0 @@
-{
-	"permissions": {
-		"allow": ["WebSearch", "Read(//Users/mikaelweiss/code/Strive/**)"],
-		"deny": [],
-		"ask": []
-	}
-}
